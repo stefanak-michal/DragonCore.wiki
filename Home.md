@@ -3,18 +3,24 @@ Welcome to the DragonMVC wiki!
 
 # Installation and setup
 
-Just copy/clone and set database in "config/main.cfg.php".  
-For different development configurations you can create same config file with prefix "." (.main.cfg.php) in config directory.  
-For define CSS/JS config files use assets.cfg.php - This file is readed by core Router for generating asset url.  
-Routes definitions in "config/routes.cfg.php".
+Just copy/clone. Set all important things in "config" directory. Start developing.
+
+* * *
+
+# Config
+
+For different development workspaces you can create same config file with prefix "." (.main.cfg.php) in config directory.  
+To define CSS/JS config files use `assets.cfg.php`. This file is used by helpers\Assets.  
+Routes definitions you can find in "config/routes.cfg.php".
 
 * * * 
 
 # Debug
 
-Available route redirect debugging, set "debug" key with any true value in config file.
+Development workspace has automatically turned on debug system. You can turn it off with setting up `"debug" => 0` in main config file.  
+Another option to disable or enable debug system is get url parameter `?debug=0` or `?debug=1`.
 
-Core is automatic generating debug output with loaded files, timers and queries. It's stored as html in directory `project_root/tmp/debug/`.
+Core is automatic generating debug output with loaded files, timers and queries. It's stored as html in directory `project_root/tmp/debug/`. Url on this file is available in requested url headers.
 
 * * * 
 
