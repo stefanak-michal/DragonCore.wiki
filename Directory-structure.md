@@ -1,29 +1,36 @@
-### assets
+## assets
 - Contains css/js/media files.
 
-### components
+## components
 - User defined classes for specific block logic.
 
-### config
+## config
 - All configuration files.
 
-### controllers
+## controllers
 - Main application logic.
+- Controller class needs to extend App class.
 
-### core
+### App class provides
+- beforeMethod and afterMethod which are called before and after called public method by router.
+- shortcut for core Router, View and Config classes
+- help method "param" to get values from GET, POST, FILES, etc.
+
+## core
 - Core logic.
 
-### helpers
+## helpers
 - Helping usually static methods.
 
-### models
+## models
 - Database table models for access.
+- Model class needs to extend Model class.
 
-### scripts
+## scripts
 - Cron/shell scripts.
 
-### vendor
+## vendor
 - Directory for 3rd classes.
 
-### views
+## views
 - View and element files.
