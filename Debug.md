@@ -1,5 +1,3 @@
-# Debug
-
 Development workspace has automatically turned on debug system. You can turn it off with setting up `"debug" => 0` in main config file.  
 Another option to disable or enable debug system is get url parameter `?debug=0` or `?debug=1`.
 
