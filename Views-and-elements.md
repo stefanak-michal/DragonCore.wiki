@@ -1,27 +1,45 @@
 ## View & Layout
-Default view file is automatically used like this: ```/views/<controller>/<method>.phtml```  
-Layout files are in subdirectory ```/views/layout/```
 
-You have a option to not use view or layout with set null.  
+**Controllers has available shortcut access for main View class:** ```$this->view```  
+**Singleton View::gi() also access this main instance.**
+
+In this description below is used _```<View>```_ because different options to approach.
+
+Default directory for this files is "views" in root. You can change it in config through key "viewsDirectory".
+
+Automatically view file is loaded like this:  
+```<root>/views/<controller>/<method>.phtml```  
+
+If you want to set custom view, you can set "view" this way:  
+```<View>->view('hp/test');```  
+It will load a file from:  
+```<root>/views/hp/test.phtml```  
+
+You can use "absolute" path from root, if you start with slash:  
+```<View>->view('/something/foo');```  
+Then result will be:  
+```<root>/something/foo.phtml```
+
+Layouts files works same way.
+
+You have a option to not use view or layout with set null. If view is a null, layout is automatically ignored.  
 ```
-\core\View::gi()->setView(null);
-\core\View::gi()->setLayout(null);
+<View>->view(null);
+<View>->layout(null);
 ```
 
 ## Elements
 
-To render element call: ```\core\View::renderElement('someName');```  
-Renderer element is searched in directory like this ```/views/elements/sortName.phtml```
+To render a element you need to instantiate class View.
 
-You have option to use "absolute" path like this ```\core\View::renderElement('/someName');```  
-Result for file will be ```/someName.phtml```
+Example:  
+```echo (new \core\View('elements/bar'))->render();```  
+Rendered element will be  
+```<root>/views/elements/bar.phtml```  
+
+Constructor also accepts variables and layout.
 
 ## Variables
 
-Everything setted with ```\core\View::gi()->set();``` is passed to layout and view.  
-Variable $project_host is automatically passed to all renders (view, layout, element), it contains homepage url.
-  
-***
-### Info
-
-You have option to change default views directory and default view extension in ```/core/View.php```
+Everything setted with ```<View>->set();``` and ```<View>->vars();``` is passed to layout and view.  
+Variable ```$project_host``` is automatically passed to all renders (view, layout, element), it contains homepage url.
