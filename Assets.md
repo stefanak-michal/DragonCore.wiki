@@ -9,7 +9,15 @@ In code call make a call to register assets. First argument is a `key` from conf
 \helpers\Assets::add('default', \helpers\Assets::TYPE_JS);
 ``` 
 
-It will be rendered with call usually placed in <head> in layout file.
+It will be rendered with call, usually placed in `<head>` in layout file.
 ```php
 <?= helpers\Assets::draw() ?>
 ```
+
+# Versioning
+
+System is automatically putting file update time as a version of it. There is no need to manually update or specify it.
+
+# Minimize
+
+There is no automatic minize system, but it supports minimized versions. For example if you have asset file `default.js` and `default.min.js`, system will use `default.js` in development and `default.min.js` in production.
