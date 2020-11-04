@@ -10,7 +10,7 @@ Welcome to the DragonMVC wiki!
 ## Additional info
 - [[CLI]]
 - [[Emails]]
-- [[Global constants]]
 
 ## Others
+- [[Global constants]]
 - [[Debug]]
