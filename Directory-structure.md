@@ -11,7 +11,7 @@
 - Main application logic.
 - Controller class needs to extend App class.
 
-### App class provides
+**App class provides**
 - beforeMethod and afterMethod which are called before and after called public method by router.
 - shortcut for core Router, View and Config classes
 - help method "param" to get values from GET, POST, FILES, etc.
