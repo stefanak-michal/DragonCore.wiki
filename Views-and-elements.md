@@ -1,11 +1,10 @@
 ## View & Layout
 
-**Controllers has available shortcut access for main View class:** ```$this->view```  
-**Singleton View::gi() also access this main instance.**
+**Singleton View::gi() access main instance. But you can create instances as many you want with `new View()`.**
 
-In this description below is used _```<View>```_ because different options to approach.
+In this description below is used _```<View>```_ because of different options to approach.
 
-Default directory for this files is "views" in root. You can change it in config through key "viewsDirectory".
+Default directory for view/layout/element files is `views` in root. You can change it in config through key `viewsDirectory`.
 
 Automatically view file is loaded like this:  
 ```<root>/views/<controller>/<method>.phtml```  
@@ -42,4 +41,4 @@ Constructor also accepts variables and layout.
 ## Variables
 
 Everything setted with ```<View>->set();``` and ```<View>->vars();``` is passed to layout and view.  
-Variable ```$project_host``` is automatically passed to all renders (view, layout, element), it contains homepage url.
+
