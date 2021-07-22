@@ -7,7 +7,8 @@ Method `send` accepts instance of `View`. You should place your templates somewh
 $email->send(new View('/templates/registration'));
 ```
 
-If you have pictures in your email with `cid:` prefix, this method will be looking for these files in directory with same name as template `/templates/registration/`.
+# Pictures
+Pictures in your email has to be with `cid:` prefix (`<img src="cid:image.jpg">`). Email class will be looking for these files in directory with same name as template next to template file `/templates/registration/image.jpg`.
 
 # Config
 
