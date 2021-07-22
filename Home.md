@@ -1,4 +1,6 @@
-Welcome to the DragonMVC wiki!
+# Basic informations
+
+Main goal is to keep it simple and lightweight. You can use project structure how it is and add your files into it. Or you can keep this framework somewhere else and keep your application clean. Also this way you can have multiple projects using the same core. You only need to include `init.php` file to make it work.
 
 ## Main info
 - [[Directory structure]]
