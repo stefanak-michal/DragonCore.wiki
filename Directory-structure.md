@@ -3,7 +3,7 @@
 
 ## components
 - User defined classes for specific block logic.
-- Available email components as PHPMailer facade.
+- Available [Email](https://github.com/stefanak-michal/DragonMVC/wiki/Emails) component as PHPMailer facade.
 
 ## config
 - All configuration files.
