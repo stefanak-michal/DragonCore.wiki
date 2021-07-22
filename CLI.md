@@ -1,11 +1,5 @@
-Win
-```
-php.exe <path to script file in project scripts folder> <production|development>
-```
+At the beginning of your script file you can include your `index.php` file which contains include of core `init.php` file. After this line of code you can write your script how you would like.
 
-Linux
 ```
-./runcli.sh -v <script name with or without .php>
+php <path to script file in project scripts folder>
 ```
-
-Argument -v is optional, means verbose output.
