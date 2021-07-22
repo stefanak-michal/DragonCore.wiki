@@ -1,3 +1,7 @@
+## Template system
+
+None! Why to add more complexity and slowness? You can write html, insert php pieces into it. It fast and it works without need to learn something new.
+
 ## View & Layout
 
 **Singleton View::gi() access main instance. But you can create instances as many you want with `new View()`.**
