@@ -3,3 +3,5 @@ At the beginning of your script file you can include your `index.php` file which
 ```
 php <path to script file in project scripts folder>
 ```
+
+Autorun of core is automatically disabled in CLI environment.
