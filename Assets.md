@@ -1,10 +1,6 @@
-# Config
-
-Assets files should be located in `assets` directory.
-
 # Usage
 
-In code make a call to register assets. First argument is a path to asset file relative to assets directory. Helper supports css and js files.
+You can make a call to register assets. First argument is a path to asset file relative to assets directory. Helper supports css and js files.
 ```php
 \helpers\Assets::add('css/default.css');
 ``` 
