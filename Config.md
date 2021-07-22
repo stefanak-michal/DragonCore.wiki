@@ -1,6 +1,4 @@
-Configuration is held at `/config` directory. Config files directly placed in this directory are respectively merged (and overwrited) by workspace files in subdirectories (production and development directories) and dot files.
-
-You can also create config file with same name and "dot" at the beginning. These files are usually ignored by VCS. It will look like this `/config/.main.cfg.php`. There has to be standard file `/config/main.cfg.php` to load dot file. It works only on development workspace.
+Configuration is held at `/config` directory. Config files directly placed in this directory are respectively merged (and overwrited) by workspace files in subdirectories (`production` and `development` directories).
 
 Config supports 3 types of configuration files. Config, lookup table and json. First 2 types are php files with array.
 
@@ -8,11 +6,10 @@ System is auto loading these files:
 - main.cfg.php - php file with array variable named `$aConfig`
 - main.lt.php - php file with array variable named `$lookUpTable`
 - routes.cfg.php - Contains list of allowed routes with placeholders
-- assets.json - Contains list of available js and css files
 
 ## Class Config
 
-Is available with singleton method ```\core\Config::gi()```. Controllers also have access to this instance through object property ```$this->config```.
+Is available with singleton method ```\core\Config::gi()```.
 
 File extensions for config files can be changed on static properties:
 - cfgAffix - default `.cfg.php`
@@ -53,4 +50,4 @@ $pi = \core\Config::gi()->lt('math.pi');
 
 ## Auto apply config
 
-Class ```\helpers\Utils``` contains method ```applyConfig```. This method accept first argument instance of any class and second argument key from config file. Main purpose is to call on class, where you want to set up different properties. You can see usage of it in abstract model ```\models\Model::__construct()```.
+Config class contains static method ```apply```. This method accept first argument instance of any class and second argument key from loaded configuration. Main purpose is to call on class, where you want to set up different properties. You can see usage of it in [AModel constructor](https://github.com/stefanak-michal/DragonMVC/blob/master/models/AModel.php#L65).
