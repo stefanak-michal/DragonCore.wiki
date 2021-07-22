@@ -6,7 +6,7 @@ None! Why to add more complexity and slowness? You can write html and insert php
 
 To render vies and layouts you have to use `\core\View` class. It has dual usage:
 - Singleton - it's the main instance for controller->method logic `\core\View::gi()`
-- Instantiation - when you need to render any view `new \core\View('<view>')`
+- Instantiation - when you need to render any view `new \core\View()`
 
 In this description below is used _```<View>```_ because of two different options to access instance of this class.
 
