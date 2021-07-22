@@ -1,6 +1,6 @@
 ## Template system
 
-None! Why to add more complexity and slowness? You can write html, insert php pieces into it. It fast and it works without need to learn something new.
+None! Why to add more complexity and slowness? You can write html and insert php pieces into it. It's fast and it works without the need to learn something new.
 
 ## View & Layout
 
