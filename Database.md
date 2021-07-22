@@ -1,0 +1,24 @@
+# MySQL / MariaDB
+
+Framework has support for MySQL/MariaDB database with [MeekroDB](https://meekro.com/) library. Model files should be located in `models` directory and they have to extend AModel class.
+
+Constructor accepts config key. This key is used with `\core\Config::apply()`. [More info](https://github.com/stefanak-michal/DragonMVC/wiki/Config)
+
+Model class has to have three basic properties:
+- table
+- primary_key
+- columns
+
+**But you don't have to worry about them if are following proper naming conventions.**
+
+### table
+
+If Model class name transfered to snake_case is equal to table name, it's configured automatically. If table name is missing in this property, you will get a error.
+
+### primary_key
+
+Your column name of primary key. If you don't setup primary_key, it will use first column from table.
+
+### columns
+
+They are automatically loaded by table name.
