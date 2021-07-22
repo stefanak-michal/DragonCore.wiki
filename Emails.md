@@ -1,10 +1,13 @@
-For sending email you can use ```\components\Email``` class. It's using popular PHPMailer which is included in vendor directory.
+For sending email you can use facade ```\components\Email``` class. It's using popular PHPMailer which is included in vendor directory.
 
 # Templates
 
-For choosing right template class Email count on magic method. That means if you call ```$clsEmail->sample()``` for example, class Email will be looking for template with name "sample".
+Method `send` accepts instance of `View`. You should place your templates somewhere in custom directory and call it this way:
+```php
+$email->send(new View('/templates/registration'));
+```
 
-Class Email is loading email templates from ```<project>/templates/email/<template name>``` and rendering them through ```\core\View```.
+If you have pictures in your email with `cid:` prefix, this method will be looking for these files in directory with same name as template `/templates/registration/`.
 
 # Config
 
