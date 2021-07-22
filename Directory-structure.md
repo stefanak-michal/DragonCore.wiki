@@ -3,34 +3,32 @@
 
 ## components
 - User defined classes for specific block logic.
+- Available email components as PHPMailer facade.
 
 ## config
 - All configuration files.
 
 ## controllers
 - Main application logic.
-- Controller class needs to extend App class.
-
-**App class provides**
-- beforeMethod and afterMethod which are called before and after called public method by router.
-- shortcut for core Router, View and Config classes
-- help method "param" to get values from GET, POST, FILES, etc.
+- Controller classes needs to implements [IController](https://github.com/stefanak-michal/DragonMVC/blob/master/controllers/IController.php) interface.
 
 ## core
 - Core logic.
 
 ## helpers
-- Helping usually static methods.
+- Classes with usually helping static methods.
 
 ## models
 - Database table models for access.
-- Model class needs to extend Model class.
+- Model class needs to extend abstract AModel class.
 
 ## scripts
 - Cron/shell scripts.
 
 ## vendor
 - Directory for 3rd classes.
+- MeekroDB - database library.
+- PHPMailer - email library.
 
 ## views
-- View and element files.
+- View, layout and element files.
