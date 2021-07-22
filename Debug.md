@@ -21,6 +21,7 @@ Debug generator collects debug informations and you can get them as html which c
 public function afterMethod()
 {
   $content = \Core\View::gi()->render();
+
   // this is core timer stopped after this method,
   // but if we want this information in debug toolbar we have to stop this timer here
   \core\Debug::timer('afterMethod');
