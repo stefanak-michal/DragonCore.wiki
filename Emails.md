@@ -2,7 +2,7 @@ For sending email you can use facade ```\components\Email``` class. It's using p
 
 # Templates
 
-Method `send` accepts instance of `View`. You should place your templates somewhere in custom directory (ex. templates) and call it this way:
+Method `send` accepts instance of `View`. You should place your email templates (views) somewhere in custom directory (ex. templates) and call it this way:
 ```php
 $email->send(new View('/templates/registration'));
 ```
