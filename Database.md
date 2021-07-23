@@ -2,7 +2,7 @@
 
 Framework has support for MySQL/MariaDB database with [MeekroDB](https://meekro.com/) library. Model files should be located in `models` directory and they have to extend AModel class.
 
-Constructor accepts config key. This key is used with `\core\Config::apply()`. [More info](https://github.com/stefanak-michal/DragonMVC/wiki/Config)
+Constructor accepts config key. This key is used with `\core\Config::apply()`. [[Config]]
 
 Model class has to have three basic properties:
 - table
