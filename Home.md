@@ -12,6 +12,7 @@ If you need to just load the framework without executing controllers logic, writ
 - [[Views and elements]]
 
 ## Additional info
+- [[Database]]
 - [[CLI]]
 - [[Emails]]
 
