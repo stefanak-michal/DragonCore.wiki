@@ -11,7 +11,7 @@ This is identified by ip localhost or 127.0.0.1, or if directory `<app>/config/d
 
 **DRAGON_DEBUG** - if it's debug system turned on
 
-You can define any of these by yourself before including `init.php` file.
+You can define (overwrite) any of these by yourself before including `init.php` file.
 ```php
 define('BASE_PATH', __DIR__);
 ```
