@@ -1,11 +1,17 @@
-DS - shortcut for const DIRECTORY_SEPARATOR
+**DS** - shortcut for const DIRECTORY_SEPARATOR
 
-BASE_PATH - path to root of project (without directory separator at end)
+**BASE_PATH** - path to root of project (without directory separator at end)  
 
-IS_CLI - if it's running as script
+**DRAGON_PATH** - root directory of framework (without directory separator at end)
 
-IS_WORKSPACE - if it's running on working platform
+**IS_WORKSPACE** - if it's running on working platform  
+This is identified by ip localhost or 127.0.0.1, or if directory `<app>/config/development` exists.
 
-DRAGON_DEBUG - if it's debug system turned on
+**IS_CLI** - if it's running as script
 
-DRAGON_PATH - root directory of framework
+**DRAGON_DEBUG** - if it's debug system turned on
+
+You can define any of these by yourself before including `init.php` file.
+```php
+define('BASE_PATH', __DIR__);
+```
