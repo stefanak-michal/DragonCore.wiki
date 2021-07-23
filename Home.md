@@ -4,7 +4,7 @@ Main goal is to keep it simple and lightweight. You can use project structure ho
 
 If you need to just load the framework without executing controllers logic, write `$autorun = false;` before init.php include. Framework main Dragon class instance is available in variable `$app`.
 
-Framework requires:
+### Framework requires:
 - short_open_tag = On
 
 ## Main info
