@@ -9,7 +9,7 @@ Model class has to have three basic properties:
 - primary_key
 - columns
 
-**But you don't have to worry about them if are following proper naming conventions.**
+**But you don't have to worry about them if you are following proper naming conventions.**
 
 ### table
 
