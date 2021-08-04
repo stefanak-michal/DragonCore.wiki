@@ -23,6 +23,11 @@ $aConfig = [
         'admin/Dashboard' => [
              // <project_host>/admin/dashboard -> controllers/admin/Dashboard->index()
              'admin/dashboard' => 'index'
+        ],
+
+        //You can also use this style
+        \controllers\admin\Dashboard::class => [
+             //some routes
         ]
     ]
 ];
