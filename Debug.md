@@ -4,7 +4,7 @@ Core is automatic generating debug output with loaded files, timers and queries.
 
 Call ```\core\Debug::var_dump($param);``` to write any variable to log. This method has global alias `dump()`.
 
-Call ```\core\Debug::timer($key);``` to measure execution time of script part. Don't forget call it second time to stop timer and write result to log.
+Call ```\core\Debug::timer($key);``` to measure execution time of script part. Don't forget call it second time to stop timer and write result to log. All open timers are automatically closed before generating report.
 
 # Toolbar
 
@@ -21,13 +21,10 @@ Debug generator collects debug informations and you can get them as html which c
 public function afterMethod()
 {
   $content = \Core\View::gi()->render();
-
-  // this is core timer stopped after this method,
-  // but if we want this information in debug toolbar we have to stop this timer here
-  \core\Debug::timer('afterMethod');
-
   // insert toolbar before body closing tag
   $pos = strrpos($content, '</body>');
-  echo substr_replace($content, \core\debug\Generator::onsite(), $pos, 0);
+  if (IS_WORKSPACE && $pos !== false)
+    $content = substr_replace($content, \core\Debug::onsite(), $pos, 0);
+  echo $content;
 }
 ```
