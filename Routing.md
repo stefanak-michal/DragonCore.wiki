@@ -32,7 +32,7 @@ $aConfig = [
 
 ## Generating
 
-Standart url generate looks like this ```\core\Router::gi()->url(Homepage::class, 'index');```. It calls ```/controllers/Homepage.php``` and public method `index()`.
+Standard url generate looks like this ```\core\Router::gi()->url(Homepage::class, 'index');```. It calls ```/controllers/Homepage.php``` and public method `index()`.
 
 For homepage url you can use shortcut ```\core\Router::gi()->homepage();```.
 
