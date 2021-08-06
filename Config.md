@@ -50,4 +50,4 @@ $pi = \core\Config::gi()->lt('math.pi');
 
 ## Auto apply config
 
-Config class contains static method ```apply```. This method accept first argument instance of any class and second argument key from loaded configuration. Main purpose is to call on class, where you want to set up different properties. You can see usage of it in [AModel constructor](https://github.com/stefanak-michal/DragonMVC/blob/master/models/AModel.php#L65).
+Config class contains static method ```apply```. This method accept first argument instance of any class and second argument key from loaded configuration. Main purpose is to call on class, where you want to set up different properties. You can see usage of it in [AModel constructor](https://github.com/stefanak-michal/DragonMVC/blob/master/models/AModel.php#L68).
