@@ -5,7 +5,7 @@ Routing works with specification in config with key "routes", usually specified 
 ## How it works
 
 Router will take first match from config file.  
-Namespace `controllers` is automatically prefixed. Available placeholders are %i (int), %d (double with dot) and %s (string).
+Namespace word `controllers` is automatically prefixed. Available placeholders are %i (int), %d (double with dot) and %s (string).
 
 ```php
 $aConfig = [
@@ -33,12 +33,14 @@ $aConfig = [
 ];
 ```
 
+## String placeholder
 
+To read string from url with placeholder `%s` default regular expression is `[\w\-]+`. You can specify own with config key `routeStringRegex`.
 
 ## Generating
 
 Standard url generate looks like this ```\core\Router::gi()->url(Homepage::class, 'index');```. It calls ```/controllers/Homepage.php``` and public method `index()`.
 
-For homepage url you can use shortcut ```\core\Router::gi()->homepage();```.
+For homepage url you can use shortcut ```\core\Router::gi()->homepage();```. What is homepage is specified by [[Config]].
 
 To redirect user somewhere else you can use ```\core\Router::gi()->redirect();```. It supports message which is passed as cookie. In debug mode redirecting showing custom page with more information about call.
