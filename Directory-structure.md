@@ -20,7 +20,7 @@
 
 ## models
 - Database table models for access.
-- Model class needs to extend abstract AModel class.
+- Model classes should extend abstract AModel class.
 
 ## scripts
 - Cron/shell scripts.
