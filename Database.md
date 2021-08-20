@@ -4,6 +4,21 @@ Framework has support for MySQL/MariaDB database with [MeekroDB](https://meekro.
 
 Constructor accepts config key. This key is used with `\core\Config::apply()`. [[Config]]
 
+## Sample configuration:
+
+```php
+//config file
+'mysql' => [
+    'user' => 'root',
+    'password' => '',
+    'dbName' => 'database_name',
+    'host' => 'localhost',
+    'encoding' => 'utf8'
+],
+```
+
+## Model properties
+
 Model class has to have three basic properties:
 - table
 - primary_key
