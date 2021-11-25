@@ -37,3 +37,9 @@ Your column name of primary key. If you don't setup primary_key, it will use fir
 ### columns
 
 They are automatically loaded by table name.
+
+## Custom error handler
+
+Standard behaviour depends on workspace. For development workspace errors are inserted into debug. For production workspace error is written into log file and website is exited with error code 500.
+
+You can change this behaviour if you override `protected function errorHandler` from `abstract class AModel` and do what you like.
