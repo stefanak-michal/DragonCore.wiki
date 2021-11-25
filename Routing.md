@@ -1,11 +1,17 @@
 ## Configuration
 
-Routing works with specification in config with key "routes", usually specified in file ```/config/routes.cfg.php```. This file is autoloaded.
+Routing works with specification in config with key "routes", usually specified in file ```/config/routes.cfg.php```.
+
+You can also use annotation @route on public methods in controllers. But you have to enable this with config value `parseControllerRoutes`. If this option is enabled Router at beginning analyze controller files and create routes table from them.
+
+Both options are combined and config file has higher priority.
 
 ## How it works
 
-Router will take first match from config file.  
+Router will take first match from routes table.  
 Namespace word `controllers` is automatically prefixed. Available placeholders are %i (int), %d (double with dot) and %s (string).
+
+### Config file
 
 ```php
 $aConfig = [
@@ -31,6 +37,17 @@ $aConfig = [
         ]
     ]
 ];
+```
+
+### Method annotation
+
+Method has to be explicitly set as public.
+
+```php
+/**
+ * @route page/simple
+ */
+public function simplePage() { }
 ```
 
 ## String placeholder
