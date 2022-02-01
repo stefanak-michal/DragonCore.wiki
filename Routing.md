@@ -16,7 +16,7 @@ Namespace word `controllers` is automatically prefixed. Available placeholders a
 ```php
 $aConfig = [
     'routes' => [
-        // <project_host>/homepage/index -> controllers/Homepage->index()
+        // <project_host>/homepage/index -> controllers/homepage->index()
         'homepage/index',
         // <project_host>/course/6-some-title -> controllers/Homepage->course(int $i, string $s)
         'course/%i-%s' => 'Homepage/course',
