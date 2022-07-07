@@ -51,3 +51,6 @@ Rendered element will be
 
 Everything setted with ```<View>->set();``` and ```<View>->vars();``` is passed to layout and view.  
 
+# After render
+
+Class \core\View contains public static property ```$afterRender``` where you can assign callable which will be called everytime view or layout is rendered. Callable is invoked with two arguments, path to rendered file and rendered content. Your callable should return modified content.
