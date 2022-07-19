@@ -46,6 +46,6 @@ You can change this behaviour if you override `protected function errorHandler` 
 
 # Neo4j
 
-Let me introduce to the world of graph databases. Leading database is [Neo4j](https://neo4j.com/) and for communication with their database is used protocol specification called [Bolt](https://github.com/neo4j-php/Bolt). Framework installs wrapper `Neo4j` which provides basic functionality for work with this database. https://github.com/stefanak-michal/neo4j-bolt-wrapper
+Let me introduce to the world of graph databases. Leading database is [Neo4j](https://neo4j.com/) and for communication with their database is used protocol specification called [Bolt](https://github.com/neo4j-php/Bolt). Framework installs wrapper which provides basic functionality for work with this database. [Neo4j bolt Wrapper](https://github.com/stefanak-michal/neo4j-bolt-wrapper)
 
 _Project `main.cfg.php` contains already default login and log handler setup._
